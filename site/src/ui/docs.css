@@ -1,0 +1,117 @@
+.docs-code,
+.docs-vocab,
+.docs-close {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 32px 48px;
+}
+
+/* Wide enough for the Rust snippet, which is the longest code on the page. */
+.docs-code {
+  grid-template-columns: minmax(0, 5fr) minmax(0, 8fr);
+  column-gap: 32px;
+}
+
+.docs-vocab {
+  margin-top: 24px;
+}
+
+.docs-stack {
+  display: grid;
+  gap: 24px;
+  min-width: 0;
+}
+
+.docs-vocab .docs-stack {
+  gap: 40px;
+}
+
+.vocab-note {
+  color: var(--ink-2);
+  font-size: 0.9375rem;
+}
+
+.vocab-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+}
+
+.docs-bullets {
+  display: grid;
+  gap: 8px;
+  padding-left: 20px;
+  list-style: square;
+}
+
+.docs-bullets ::marker {
+  color: var(--ink-2);
+}
+
+.docs-close {
+  margin-top: 16px;
+}
+
+.docs-close p,
+.docs-close li {
+  max-width: 68ch;
+}
+
+.docs-legal {
+  display: flex;
+  gap: 24px;
+  color: var(--ink-2);
+}
+
+@media (min-width: 961px) {
+  .table-layers,
+  .table-stride,
+  .table-vocab,
+  .table-constants {
+    table-layout: fixed;
+  }
+
+  .table-layers th:nth-child(1) {
+    width: 18%;
+  }
+
+  .table-layers th:nth-child(2) {
+    width: 16%;
+  }
+
+  .table-stride th:first-child {
+    width: 14%;
+  }
+
+  .table-vocab th:first-child {
+    width: 184px;
+  }
+
+  .table-constants th:nth-child(1) {
+    width: 220px;
+  }
+
+  .table-constants th:nth-child(2) {
+    width: 88px;
+  }
+
+  .table-vocab th,
+  .table-vocab td,
+  .table-constants th,
+  .table-constants td {
+    padding-block: 8px;
+  }
+}
+
+@media (max-width: 960px) {
+  .docs-code,
+  .docs-vocab,
+  .docs-close {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .table-vocab td::before {
+    content: none;
+  }
+}

@@ -7,6 +7,8 @@ Fail-closed, escalate-only Windows safety boundary for desktop and computer-use 
 
 Desktop and computer-use agents operating over UI Automation, screenshots, keyboard/mouse synthesis, and `ShellExecuteW` face indirect prompt injection, UI label spoofing, localized shell dialogs, obfuscated command lines, and synthetic self-approval attacks. `win-agent-guard` isolates those enforcement invariants into a small, deterministic, property-tested library and CLI.
 
+Try the five layers in your browser: [interactive workbench and documentation](https://05nercopolis.github.io/win-agent-guard/).
+
 ## Five Defense Layers
 
 | Layer | Module | Threat Addressed | Enforced Invariant |
